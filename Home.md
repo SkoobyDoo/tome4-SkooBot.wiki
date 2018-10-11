@@ -21,7 +21,7 @@ Ultimately, the goal for starting a character with the assistance of SkooBot wil
 6. The bot will stop playing under a variety of circumstances that the bot has determined warrant your (hopefully) skilled assistance and caution.
 7. The bot will also stop when it learns a new ability and prompt you to configure the usage of the ability by the bot.
 8. Upon clearing a level, the bot will continue to the next level as determined by a pre-configured level/dungeon route (Optionally configurable)
-9. The bot will terminate its execution at a pre-determined (but configurable) level. By default this level will be approximately level 15, depending on how well the bot performs once these functions are all implemented.
+9. The bot will terminate its execution at a pre-determined (but configurable) character level. By default this level will be approximately level 15, depending on how well the bot performs once these functions are all implemented.
 
 Ideally, once these functions are all implemented and tuned, a sufficiently good character build will require **zero player intervention** outside of configuring ability use to reach the target level.
 
